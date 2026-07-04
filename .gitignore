@@ -1,0 +1,19 @@
+# --- Python Specifics ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# --- Microsoft Office Temporary Files ---
+# When Excel/Word are open, they create hidden temporary owner files
+~$*.xlsx
+~$*.docx
+
+# --- Project Data & Outputs ---
+# Ignore the generated reports inside the output folder
+02_output_files/*
+
+# But do not ignore the folder structure itself
+!02_output_files/.gitkeep
